@@ -1,5 +1,5 @@
 
-name: Daily Fashion Intelligence Collection
+name: FASHION INTEL Daily Collection
 
 on:
   schedule:
@@ -29,4 +29,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Update daily fashion intelligence"
-          file_pattern: data/news.json
+          file_pattern: "data/news.json"

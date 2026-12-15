@@ -375,7 +375,11 @@ function escapeNewsHTML(value) {
   })[char]);
 }
 
-loadFashionNews();
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", loadFashionNews);
+} else {
+  loadFashionNews();
+}
 </script>
 </body>
 </html>

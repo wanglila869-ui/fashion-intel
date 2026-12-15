@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FASHION INTEL — Fashion Trend Intelligence</title>
+<style>
+:root {
+  --paper: #f5f4ef;
+  --ink: #292b28;
+  --muted: #85877f;
+  --line: #d9d8d1;
+  --olive: #858b7c;
+  --black: #252623;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Arial, "Helvetica Neue", sans-serif;
+}
+a { color: inherit; text-decoration: none; }
+header {
+  padding: 27px 5.5% 0;
+}
+.topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+.brand {
+  text-align: center;
+  padding: 35px 0 27px;
+}
+.brand h1 {
+  margin: 0;
+  font-size: clamp(35px, 6vw, 67px);
+  font-weight: 400;
+  letter-spacing: .13em;
+}
+.brand p {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  gap: clamp(18px, 4vw, 54px);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 17px 10px;
+  overflow-x: auto;
+}
+nav a {
+  white-space: nowrap;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  transition: color .2s;
+}
+nav a:hover { color: var(--olive); }
+main {
+  max-width: 1440px;
+  margin: auto;
+  padding: 45px 5.5% 70px;
+}
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 18px;
+}
+.eyebrow {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+h2 {
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: .06em;
+  margin: 7px 0 0;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  min-height: 420px;
+  margin-bottom: 58px;
+}
+.hero-image {
+  min-height: 420px;
+  background:
+    linear-gradient(0deg, rgba(0,0,0,.05), transparent),
+    url("https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1600&q=85")
+    center 35% / cover;
+}
+.hero-copy {
+  background: #e8e6df;
+  padding: clamp(25px, 5vw, 65px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.hero-copy .eyebrow { color: #77796f; }
+.hero-copy h2 {
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.12;
+  letter-spacing: .015em;
+  margin: 20px 0;
+}
+.hero-copy p {
+  color: #66685f;
+  font-size: 12px;
+  line-height: 1.9;
+  max-width: 330px;
+}
+.read-more {
+  display: inline-block;
+  margin-top: 24px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--ink);
+  width: fit-content;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+.stories { margin-bottom: 60px; }
+.story-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 13px;
+}
+.story { min-width: 0; }
+.story-image {
+  aspect-ratio: 3 / 4;
+  background-size: cover;
+  background-position: center;
+  transition: opacity .25s;
+}
+.story:hover .story-image { opacity: .83; }
+.story-info {
+  background: var(--black);
+  color: white;
+  padding: 15px 13px 17px;
+  min-height: 76px;
+}
+.story-info h3 {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: .08em;
+}
+.story-info p {
+  margin: 0;
+  color: #b8b9b1;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+.trend-strip {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin-top: 20px;
+}
+.trend-item {
+  padding: 25px 20px;
+  border-right: 1px solid var(--line);
+}
+.trend-item:last-child { border: 0; }
+.trend-item span {
+  font-size: 9px;
+  color: var(--muted);
+  letter-spacing: 1.5px;
+}
+.trend-item h3 {
+  font-size: 16px;
+  font-weight: 400;
+  margin: 12px 0 5px;
+}
+.trend-item p {
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.7;
+  margin: 0;
+}
+footer {
+  padding: 28px 5.5%;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+@media (max-width: 760px) {
+  header { padding: 20px 5% 0; }
+  .brand { padding: 30px 0 24px; }
+  nav { justify-content: flex-start; gap: 25px; }
+  main { padding: 30px 5% 50px; }
+  .hero { grid-template-columns: 1fr; }
+  .hero-image { min-height: 350px; }
+  .hero-copy { padding: 30px 25px; }
+  .story-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .trend-strip { grid-template-columns: 1fr; }
+  .trend-item { border-right: 0; border-bottom: 1px solid var(--line); }
+  .trend-item:last-child { border-bottom: 0; }
+  footer { gap: 15px; flex-wrap: wrap; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="topline">
+    <span>INDEPENDENT FASHION RESEARCH</span>
+    <span>VOL. 001 &nbsp; / &nbsp; 2026</span>
+  </div>
+  <div class="brand">
+    <h1>FASHION INTEL</h1>
+    <p>FASHION · TREND · CULTURE</p>
+  </div>
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#runway">RUNWAY</a>
+    <a href="#trends">TRENDS</a>
+    <a href="#brands">BRANDS</a>
+    <a href="#creative">CREATIVE</a>
+    <a href="#saved">SAVED</a>
+  </nav>
+</header>
+
+<main id="home">
+  <section class="section-head">
+    <div>
+      <div class="eyebrow">CURATED FOR YOU</div>
+      <h2>THE DAILY EDIT</h2>
+    </div>
+    <div class="eyebrow">FASHION INTELLIGENCE / 001</div>
+  </section>
+
+  <section class="hero">
+    <div class="hero-image"></div>
+    <div class="hero-copy">
+      <div class="eyebrow">01 / EDITOR'S SELECTION</div>
+      <h2>THE NEW<br>LANGUAGE OF<br>FASHION</h2>
+      <p>A closer look at the silhouettes, ideas and visual languages shaping contemporary fashion.</p>
+      <a class="read-more" href="#runway">EXPLORE THE EDIT &nbsp; ↗</a>
+    </div>
+  </section>
+
+  <section class="stories" id="runway">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">DISCOVER WHAT MATTERS</div>
+        <h2>LATEST STORIES</h2>
+      </div>
+      <div class="eyebrow">VIEW ALL &nbsp; ↗</div>
+    </div>
+
+    <div class="story-grid">
+      <a class="story" href="#runway">
+        <div class="story-image" style="background-image:url('https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=85')"></div>
+        <div class="story-info"><h3>RUNWAY NOTES</h3><p>COLLECTION / SHOWS</p></div>
+      </a>
+      <a class="story" href="#trends">
+        <div class="story-image" style="background-image:url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=85')"></div>
+        <div class="story-info"><h3>THE TREND REPORT</h3><p>COLOR / MATERIAL</p></div>
+      </a>
+      <a class="story" href="#brands">
+        <div class="story-image" style="background-image:url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=85')"></div>
+        <div class="story-info"><h3>BRAND STORIES</h3><p>IDENTITY / CAMPAIGN</p></div>
+      </a>
+      <a class="story" href="#creative">
+        <div class="story-image" style="background-image:url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=85')"></div>
+        <div class="story-info"><h3>IMAGE ARCHIVE</h3><p>PHOTOGRAPHY / ART</p></div>
+      </a>
+    </div>
+  </section>
+
+  <section id="trends">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">INSIGHTS & OBSERVATIONS</div>
+        <h2>THE TREND INDEX</h2>
+      </div>
+    </div>
+    <div class="trend-strip">
+      <div class="trend-item">
+        <span>01 / SILHOUETTE</span>
+        <h3>Shape & Proportion</h3>
+        <p>观察廓形变化与服装比例语言。</p>
+      </div>
+      <div class="trend-item">
+        <span>02 / COLOR</span>
+        <h3>Color Direction</h3>
+        <p>追踪季节色彩与品牌配色倾向。</p>
+      </div>
+      <div class="trend-item">
+        <span>03 / MATERIAL</span>
+        <h3>Texture & Fabric</h3>
+        <p>收集面料、肌理与材质创新。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>FASHION INTEL © 2026</span>
+  <span>AN ONGOING STUDY OF FASHION</span>
+</footer>
+</body>
+</html>

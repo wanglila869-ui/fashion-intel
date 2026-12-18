@@ -1,64 +1,274 @@
 {
-  "updated_at": "2026-12-17T03:45:21.546627+00:00",
+  "updated_at": "2026-12-18T02:59:06.082159+00:00",
   "total": 40,
   "items": [
     {
-      "title": "This Year, The Shopper’s First Choice in Fashion is Secondhand",
-      "summary_en": "Consumer Edge releases its Apparel Industry report for 2026.",
+      "title": "Brands Extend Bangladesh Safety Pact, But Pressure On Worker Rights Persists",
+      "summary_en": "Human Rights Watch says an expanded grievance system is welcome, but it can't fix retaliation or the pricing pressure that holds wages down.",
       "summary_zh": "",
       "source": "WWD",
-      "url": "https://wwd.com/sourcing-journal/industry-news/consumer-edge-resale-first-choice-fashion-1239503018/",
-      "published": "2026-12-16T22:13:00+00:00",
+      "url": "https://wwd.com/sourcing-journal/sustainability/bangladesh-accord-grievance-mechanism-human-rights-watch-1239504735/",
+      "published": "2026-12-17T23:06:52+00:00",
       "category": "INDUSTRY",
       "featured": false
     },
     {
-      "title": "Joyce F. Brown Appointed President Emeritus of Fashion Institute of Technology",
-      "summary_en": "The distinction recognizes Brown's 27 years of service as president of FIT and her distinguished career in public higher education.",
+      "title": "WWD Style Awards to Shine a Light on Ralph Lauren, Michelle Pfeiffer, Selena Gomez and More",
+      "summary_en": "The third annual Style Awards will help define the star-filled run-up to the Golden Globes.",
       "summary_zh": "",
       "source": "WWD",
-      "url": "https://wwd.com/fashion-news/fashion-scoops/joyce-f-brown-president-emeritus-fashion-institute-of-technology-1239502833/",
-      "published": "2026-12-16T21:29:31+00:00",
+      "url": "https://wwd.com/fashion-news/fashion-features/wwd-style-awards-2027-ralph-lauren-selena-gomez-1239504699/",
+      "published": "2026-12-17T22:19:34+00:00",
       "category": "INDUSTRY",
       "featured": false
     },
     {
-      "title": "The British Fashion Council, King’s Foundation Unveil Free Studio Space for Emerging Designers",
-      "summary_en": "The east London studio marks the first phase of the BFC’s Fashion House initiative, part of the organization’s 2030 strategy and its ongoing support for emerging talent.",
+      "title": "Donna Karan Showcases Artisanal Designs at Urban Zen Holiday Marketplace in New York",
+      "summary_en": "The designer has transformed her Greenwich Street studio into a curated haven featuring 17 apparel, jewelry, home decor and accessory vendors.",
       "summary_zh": "",
       "source": "WWD",
-      "url": "https://wwd.com/fashion-news/fashion-features/bfc-kings-foundation-free-studio-space-designers-london-1239502595/",
-      "published": "2026-12-16T21:10:24+00:00",
+      "url": "https://wwd.com/fashion-news/designer-luxury/donna-karan-urban-zen-holiday-marketplace-new-york-1239504361/",
+      "published": "2026-12-17T22:07:20+00:00",
       "category": "INDUSTRY",
       "featured": false
     },
     {
-      "title": "Outdoor Retail Consolidation Continues With Sportsman’s Warehouse Sale",
-      "summary_en": "Great American Outdoors Group and Sportsman's Warehouse resurrect their 2020 deal, but the merger could still face antitrust hiccups.",
+      "title": "Skechers Makes Big Moves in Running With New Athletes, Including 4 in College",
+      "summary_en": "Each of the nine athletes will train in the Aero franchise, which launched the brand's first super shoe this year.",
       "summary_zh": "",
       "source": "WWD",
-      "url": "https://wwd.com/footwear-news/shoe-industry-news/great-american-outdoors-sportsmans-warehouse-deal-antitrust-1239501594/",
-      "published": "2026-12-16T21:05:02+00:00",
+      "url": "https://wwd.com/footwear-news/shoe-industry-news/skechers-running-roster-nine-new-signees-1239504615/",
+      "published": "2026-12-17T21:50:17+00:00",
       "category": "INDUSTRY",
       "featured": false
     },
     {
-      "title": "Pentland Brands Acquires Huntington Beach, Calif.-Based Jolyn Swimwear and Activewear",
-      "summary_en": "Pentland Brands owns and manages a portfolio of sports, outdoor and fashion brands including Speedo, Berghaus, Canterbury and Ellesse.",
+      "title": "The Best Hyperpigmentation Serums to Fade Dark Spots, According to the Experts",
+      "summary_en": "Hyperpigmentation serums are effective when it comes to reducing uneven skin tone, dark spots, melasma, and other forms of discoloration. Here Vogue explains hyperpigmentation and the best serums and treatments to try.",
       "summary_zh": "",
-      "source": "WWD",
-      "url": "https://wwd.com/business-news/mergers-acquisitions/pentland-brands-acquires-jolyn-swimwear-activewear-1239501958/",
-      "published": "2026-12-16T21:00:49+00:00",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/how-to-prevent-fade-hyperpigmentation",
+      "published": "2026-12-17T21:31:58+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "Jennifer Lawrence Nails the Art of Cozy-but-Quirky Accessories",
+      "summary_en": "A jaunty little chapeau meets a well-placed scarf: J.Law's winter style is a masterclass in accessorizing.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/jennifer-lawrence-cozy-clashing-accessories-winter",
+      "published": "2026-12-17T20:09:27+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "Fashion Never Fell Out of Love With Faye Wong",
+      "summary_en": "As Cantopop icon Faye Wong releases her first collection of new music in 23 years, we revisit the style that captivates designers, collectors, and obsessives.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/fashion-never-fell-out-of-love-with-faye-wong",
+      "published": "2026-12-17T18:42:24+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "How Exactly Do I Style a Scarf These Days?",
+      "summary_en": "From over the shoulder to babushka-style, wearing a scarf has become the whole outfit.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/how-to-style-a-scarf-winter-fashion-ideas",
+      "published": "2026-12-17T17:44:49+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "Looking Back on the Biggest Beauty Trends of 2026",
+      "summary_en": "From constant worry about ferritin levels to the partless slickback ponytail, Vogue looks back at the biggest beauty and wellness trends of 2026.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/biggest-beauty-trends-2026",
+      "published": "2026-12-17T16:53:39+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "Aqua Splash, Who? Rihanna Is All In on Neon Yellow",
+      "summary_en": "While the pop of red trend that dominated the last few years was all about subtle accents, Rihanna is the poster child for a more maximalist approach.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/rihanna-pop-of-neon-yellow-2026-12-17",
+      "published": "2026-12-17T16:37:28+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "20+ Best Gifts for Men, From Tech to Fashion",
+      "summary_en": "Take the stress out of holiday shopping with Vogue’s edit of the best gifts for men. Shop timeless gifts for every interest and personality.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/gifts-for-men",
+      "published": "2026-12-17T14:11:44+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "Souvenir Chic: Juergen Teller Shoots Couture on the Sidewalks of Paris",
+      "summary_en": "From Chanel and Dior to Standing Ground and Manish Malhotra, couture confections stand out amidst the city’s riotous energy.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/juergen-teller-paris-sidewalk-couture",
+      "published": "2026-12-17T13:00:00+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "Top Fashion Influencer: Emma Sarano",
+      "summary_en": "Credits: Courtesy of Emma Sarano Belgian creator Emma Sarano (@emmasarano) has built her following on a skill that is harder than it looks: making wardrobe staples look complete and considered. With 18,000 followers on Instagram and 14,700 on TikTok, she shares her daily outfits across both platforms, along with the occasional glimpse into her life beyond getting dressed. Her style is rooted in elevated essentials, simple pieces that do not rely on logos or statement details to make an impressio",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/fashion/top-fashion-influencer-emma-sarano/2026121776366",
+      "published": "2026-12-17T12:27:25+00:00",
       "category": "INDUSTRY",
       "featured": false
     },
     {
-      "title": "Destination XL Fate to Be Determined Monday",
-      "summary_en": "The men's big and tall retailer's shareholders will vote for or against a merger with FullBeauty.",
+      "title": "10 Major Travel Trends That Will Shape 2027",
+      "summary_en": "From analog retreats to “set-jetting” adventures, the most important travel trends for 2027 will leave you full of wonder.",
       "summary_zh": "",
-      "source": "WWD",
-      "url": "https://wwd.com/menswear-news/mens-retail-business/destination-xl-fullbeauty-merger-shareholders-1239502730/",
-      "published": "2026-12-16T20:39:27+00:00",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/2027-travel-trends",
+      "published": "2026-12-17T12:23:24+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "Mercules targets 6 million euros in sales and eyes 2027 with a focus on the US and UK",
+      "summary_en": "Exterior of the Mercules pop-up in Paris in February 2026. / Mercules bag. Credits: Mercules. Madrid – Coinciding with the final days of 2026, Spanish fashion, handbag and accessories brand Mercules is taking stock of its business performance over the past year. The company is preparing to close this financial year by launching a series of strategic activations. These initiatives will not only cap off a highly positive year, but also lay the groundwork for 2027. The brand approaches the coming y",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/business/mercules-targets-6-million-euros-in-sales-and-eyes-2027-with-a-focus-on-the-us-and-uk/2026121776365",
+      "published": "2026-12-17T12:07:43+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "On the Podcast: ‘Artificial’ Star Ike Barinholtz Believes AI Is Trending the Wrong Way",
+      "summary_en": "Actor and comedian Ike Barinholtz stops by “The Run-Through” to talk fashion, pasta, and playing Elon Musk in Luca Guadagnino and Simon Rich’s “Artificial.”",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/on-the-podcast-ike-barinholtz-believes-ai-is-trending-the-wrong-way",
+      "published": "2026-12-17T11:30:00+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "7 Travel Outfits for Every Itinerary, Trip, and Style",
+      "summary_en": "Going somewhere? These travel outfits will make you feel put together before you even reach your destination.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/travel-outfit-ideas",
+      "published": "2026-12-17T11:00:00+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "Zara’s New Arrivals Are Full of Winter’s Staples and Season’s Biggest Trends",
+      "summary_en": "From leather jackets to party dresses, Zara’s new arrivals have it all.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/best-zara-finds",
+      "published": "2026-12-17T11:00:00+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "Can Fashion Filter Out Microplastics?",
+      "summary_en": "After decades of slow progress, pressure is mounting for fashion to tackle microfibers and microplastics at the source.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/can-fashion-filter-out-microplastics",
+      "published": "2026-12-17T10:30:00+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "For Sustainable Fashion, 2026 Was a Year of Contradictions",
+      "summary_en": "The past year brought more mature sustainability strategies, deeper investments in decarbonization, and critical infrastructure for circularity, but that was only half the picture. Emissions continued to rise, fast fashion dominated, and workers were overlooked. Will fashion ever learn?",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/for-sustainable-fashion-2026-was-a-year-of-contradictions",
+      "published": "2026-12-17T10:30:00+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "The Story Behind Dior Travel Retail Americas' VM Star Program",
+      "summary_en": "Credits: IWD Dior needs little introduction. Its travel retail network is another matter: a constellation of points of sale stretching from Canada to Argentina, across airports, cruise ships and border stores. Esteban Arias leads Visual Merchandising for Dior Travel Retail Americas. His passion for the work shows within minutes, and so does the goal that anchors it: every store, in every market, held to the same Dior standard. What makes his approach stand out is where he looked for the answer: ",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/business/the-story-behind-dior-travel-retail-americas-vm-star-program/2026121776362",
+      "published": "2026-12-17T09:08:11+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "Analysis: Leaner Capri pins Michael Kors revival on new CEO",
+      "summary_en": "Michael Kors boutique in Munich Image: Michael Kors Shares in US fashion group Capri Holdings fell 6.0% on December 14 and 7.3% on December 15 to close at 14.47 dollars, 30% below their November 16 close of 20.55 dollars. Capri owns Michael Kors and Jimmy Choo and trades on the New York Stock Exchange under the ticker CPRI. It is now worth about 1.5 billion dollars.",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/business/analysis-leaner-capri-pins-michael-kors-revival-on-new-ceo/2026121776360",
+      "published": "2026-12-17T08:13:21+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "ME+EM appoints Shazmeen Malik as chief product officer",
+      "summary_en": "ME+EM store LA Credits: ME+EM British luxury womenswear brand ME+EM Ltd has appointed Shazmeen Malik as its new chief product officer. Malik announced the move on LinkedIn, marking a transition from her recent advisory work and senior leadership tenure at online fashion retailer Asos.",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/people/me-em-appoints-shazmeen-malik-as-chief-product-officer/2026121776359",
+      "published": "2026-12-17T06:06:41+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "Brunello Cucinelli confirms cyber incident with no impact on business operations",
+      "summary_en": "Brunello Cucinelli Credits: Brunello Cucinelli Italian luxury fashion house Brunello Cucinelli has confirmed that a cyber-attack reported in recent press articles has had no impact on its business operations. In a press release issued on December 16, 2026, the Solomeo-based company stated that no activities have been interrupted or slowed down, and that stores and management systems continue to operate normally.",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/business/brunello-cucinelli-confirms-cyber-incident-with-no-impact-on-business-operations/2026121776358",
+      "published": "2026-12-17T05:28:27+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "FullBeauty cuts term loan debt to 55 million dollars to advance Destination XL merger",
+      "summary_en": "Avenue Credits: Business Wire US-based FBB Holdings I, Inc., operating as inclusive sizing retailer FullBeauty, has announced that its lenders have agreed to revised term loan terms to address balance sheet concerns raised by the board of directors of US-based Destination XL Group (DXL). The updated financing structure aims to strengthen the proposed merger while leaving DXL shareholders with approximately 45 percent ownership of the combined entity on a fully diluted basis.",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/business/fullbeauty-cuts-term-loan-debt-to-55-million-dollars-to-advance-destination-xl-merger/2026121776357",
+      "published": "2026-12-17T05:15:36+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "Carrie Baker to step down from Canada Goose as Guillermo Del Nogal takes CCO role",
+      "summary_en": "Canada Goose store, Lodenfrey, Germany Credits: Canada Goose Canadian performance luxury brand Canada Goose Holdings Inc. has announced the appointment of Guillermo Del Nogal as chief commercial officer, effective January 4, 2027. Del Nogal succeeds president, brand & commercial Carrie Baker, who has decided to leave the company at the end of the fiscal year following 15 years of service.",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/people/carrie-baker-to-step-down-from-canada-goose-as-guillermo-del-nogal-takes-cco-role/2026121776356",
+      "published": "2026-12-17T05:00:08+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "US apparel spending stagnates in 2026 as fashion resale surges 22 percent - Report",
+      "summary_en": "An illustration of the second-hand platform Vinted Credits: Vinted media center. US direct-to-consumer apparel spending remained flat in 2026, yet second-hand fashion expanded by 22 percent to become the fastest-growing category for the second consecutive year. The findings come from the ‘Apparel Industry Report: Heading into 2027’ released on December 16, 2026, by US data analytics firm Consumer Edge. Fast fashion, athletic apparel, footwear and plus-size apparel all continued to experience spe",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/retail/us-apparel-spending-stagnates-in-2026-as-fashion-resale-surges-22-percent-report/2026121776355",
+      "published": "2026-12-17T04:51:10+00:00",
       "category": "INDUSTRY",
       "featured": false
     },
@@ -73,26 +283,6 @@
       "featured": false
     },
     {
-      "title": "The London Fashion Week Fall/Winter 2027 Schedule Is Here",
-      "summary_en": "London Fashion Week SS27 is shaping up to be a lean-but-strong schedule, headlined by Christopher Kane’s Mulberry sophomore collection, McQueen, and old favorite Burberry.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/the-london-fashion-week-fall-winter-2027-schedule-is-here",
-      "published": "2026-12-16T18:09:09+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
-      "title": "George Michael’s Longtime Stylist Reflects on His Stylish Legacy",
-      "summary_en": "From his trusty leather jackets to his go-to jeans, stylist Sumaira Lateef looks back on George Michael’s eternal style.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/george-michael-stylist-documentary-interview",
-      "published": "2026-12-16T17:13:30+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
       "title": "Vermilion red-orange heats up the runway ahead of 2028",
       "summary_en": "Chanel & Stine Goya OFF27 - Pre-Fall Women Credits: ©Launchmetrics/spotlight In Pictures While WGSN and Coloro have named Radiant Earth, a warm, burnt orange, as their Colour of the Year 2028 , following orange's prominence on the SS27 runways , designers are already turning up the heat with a brighter, bolder take. FashionUnited spotted vermilion, a vivid orange-red, injecting a confident, optimistic energy in new pre-fall 2027 collection looks from Chanel, Christian Dior, Stine Goya, Stella Mc",
       "summary_zh": "",
@@ -103,33 +293,13 @@
       "featured": false
     },
     {
-      "title": "3 Ways to Style Coach’s Chelsea Shoulder Bag",
-      "summary_en": "The Coach Chelsea shoulder bag goes from work to play, and then some. Here’s how one Vogue editor styles it.",
+      "title": "French sportswear brand Salomon opens eighth US store in Beverly Hills",
+      "summary_en": "Salomon boutique, Beverly Hills. Credits: Salomon French sportswear brand Salomon is continuing the expansion of its retail network in the US with the opening of a point-of-sale in Beverly Hills, California, on December 16, 2026. This marks the brand's eighth location in the country and its first store in Los Angeles dedicated to performance products.",
       "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/3-ways-to-style-coach-chelsea-handbag",
-      "published": "2026-12-16T16:55:59+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
-      "title": "Rihanna Makes Weather Confusion Look Utterly Fabulous",
-      "summary_en": "Take it from Rihanna: even errand outfits are deserving of some utterly fabulous accessories.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/rihanna-weather-confusion-accessories-2026-12-16",
-      "published": "2026-12-16T16:53:16+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
-      "title": "How to Apply Bronzer for a Warm, Sculpted Glow, According to the Pros",
-      "summary_en": "When thinking about how to apply bronzer the right way, there are a few things to consider. Here, celebrity makeup artists Pat McGrath, Misha Shahzada, and J. Brandon Correa break down everything you need to know about adding warmth to the skin with bronzer.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/how-to-apply-bronzer-sculpt-glow",
-      "published": "2026-12-16T16:30:00+00:00",
-      "category": "FASHION",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/retail/french-sportswear-brand-salomon-opens-eighth-us-store-in-beverly-hills/2026121676353",
+      "published": "2026-12-16T15:36:44+00:00",
+      "category": "INDUSTRY",
       "featured": false
     },
     {
@@ -159,6 +329,16 @@
       "source": "FashionUnited",
       "url": "https://fashionunited.com/press/business/lectra-points-to-inconsistent-sizing-as-an-overlooked-sustainability-problem/2026121676347",
       "published": "2026-12-16T14:04:11+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "Inditex to bring Bershka to Uruguay in 2027 with Montevideo store",
+      "summary_en": "Bershka store at Aventura Mall in Miami, Florida (US). Credits: Bershka. Madrid – As the year draws to a close and Inditex prepares to conclude its 2026 financial year on January 31, six weeks from now, key initiatives for the Spanish fashion multinational's 2027 fiscal year are beginning to emerge. During this coming year, if plans proceed as scheduled, the company chaired by Marta Ortega will continue to scale its international profile with Bershka's entry into Uruguay.",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/retail/inditex-to-bring-bershka-to-uruguay-in-2027-with-montevideo-store/2026121676354",
+      "published": "2026-12-16T14:02:57+00:00",
       "category": "INDUSTRY",
       "featured": false
     },
@@ -219,186 +399,6 @@
       "source": "FashionUnited",
       "url": "https://fashionunited.com/education/schools/from-creativity-to-business-strategy-upskilling-with-vogue-college-of-fashion/2026121676340",
       "published": "2026-12-16T11:55:31+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "23 Fashion Girl-Approved Wedding Brands to Shop for Your Big Day",
-      "summary_en": "Shop the fashion girl-approved wedding brands crafting bridal styles that are a far cry from your traditional gown and veil.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/fashion-girl-wedding-brands",
-      "published": "2026-12-16T11:00:00+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
-      "title": "What People Really Bought in 2026, According to Independent Boutiques Across the US",
-      "summary_en": "Shoppers are having fun with fashion again—while still being extra discerning about prices.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/what-people-really-bought-in-2026-according-to-independent-boutiques-across-the-us",
-      "published": "2026-12-16T11:00:00+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
-      "title": "K-Way opens own boutique in Belgium in heart of Bruges",
-      "summary_en": "Credits: Fashion Club 70 French brand K-Way is rounding off 2026 with a new store opening in Belgium. On Tuesday, December 22, the brand will open a boutique at Steenstraat 3 in Bruges, just a stone's throw from the Markt. It marks the final Belgian opening of the year. With the Bruges store, K-Way brings its total number of standalone boutiques in Belgium to five. The brand previously opened stores in Knokke, Antwerp and Maasmechelen Village, followed by Ghent in November. Jacket born from rain",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/press/retail/k-way-opens-own-boutique-in-belgium-in-heart-of-bruges/2026121676338",
-      "published": "2026-12-16T10:17:18+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "My Jewellery opens its first atelier boutique in France",
-      "summary_en": "Credits: My Jewellery Fifteen years after its founding, My Jewellery takes another step in its international expansion. The jewellery brand opened its second boutique in Paris, also marking its first French store to feature a My Jewellery Atelier. Located on Rue Sainte-Croix de la Bretonnerie, in the heart of the Marais district, the new boutique spans approximately 90 square metres across two floors. The Parisian boutique opened its doors on 12 December 2026 and marks My Jewellery’s fifth store",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/retail/my-jewellery-opens-its-first-atelier-boutique-in-france/2026121676337",
-      "published": "2026-12-16T09:53:17+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Alessandro Michele Is Not Leaving Valentino. His Next Couture Show for the Brand Will Be in July",
-      "summary_en": "The Roman house “categorically” denies rumors of Michele’s exit and said its next couture show will be in July, instead of January.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/alessandro-michele-is-not-leaving-valentino-his-next-couture-show-for-the-brand-will-be-in-july",
-      "published": "2026-12-16T09:50:40+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
-      "title": "Moncler expands high-altitude luxury footprint with new Grenoble flagship in France",
-      "summary_en": "Moncler Grenoble flagship store in France Credits: Moncler Italian luxury outerwear label Moncler has opened its first dedicated Moncler Grenoble flagship store in France, located in the Alpine ski resort of Courchevel. Unveiled on December 16, 2026, the location marks the third global retail space exclusively focused on the brand’s technical mountain and outdoor line, following previous openings in St. Moritz in 2023 and Aspen in 2026.",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/retail/moncler-expands-high-altitude-luxury-footprint-with-new-grenoble-flagship-in-france/2026121676336",
-      "published": "2026-12-16T09:22:20+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Marc Cain abolishes CEO role as Patric Spethmann departs",
-      "summary_en": "Patric Spethmann Credits: Marc O’Polo The working relationship with CEO Patric Spethmann ended on December 15. The decision was made by the management board, which represents the company's second tier of leadership, according to a statement from Marc Cain following an enquiry by FashionUnited. Trade magazine TextilWirtschaft had previously reported on the development. The departure follows differing views on the future strategic direction of the company.",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/people/marc-cain-abolishes-ceo-role-as-patric-spethmann-departs/2026121676335",
-      "published": "2026-12-16T08:39:06+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Mood Fabrics and FIT name winners of autumn 2026 ‘Pitch FIT’ competition",
-      "summary_en": "Mood Fabrics and FIT name winners of autumn 2026 ‘Pitch FIT’ competition Credits: Pitch FIT contest website US textile retailer Mood Fabrics has partnered with the New York-based Fashion Institute of Technology’s (FIT) Jay and Patty Baker School of Business and Technology to sponsor the autumn 2026 ‘Pitch FIT’ Student Entrepreneurship Pitch Competition. The contest challenged students from across the college to turn original business ideas into fundable ventures, resulting in the selection of th",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/education/news/mood-fabrics-and-fit-name-winners-of-autumn-2026-pitch-fit-competition/2026121676334",
-      "published": "2026-12-16T05:33:51+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Fashion’s Biggest Business Lessons of 2026",
-      "summary_en": "Fifteen of fashion’s buzziest and busiest new talents break down their biggest business lessons from 2026.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/fashions-biggest-business-lessons-of-2026",
-      "published": "2026-12-16T05:30:00+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
-      "title": "Will This Be the Winter We Don’t Need a Coat?",
-      "summary_en": "This year’s super El Niño is causing weird weather all over the world, including an abnormally warm winter in parts of the US. It’s another sign that brands need to rethink seasons in the era of climate change.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/will-this-be-the-winter-we-dont-need-a-coat",
-      "published": "2026-12-16T05:30:00+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
-      "title": "Fashion brand Von Dutch expands US retail presence with first NYC location",
-      "summary_en": "Von Dutch store Credits: Von Dutch via Facebook Fashion brand Von Dutch has opened its first retail store in New York City, located at 33 Crosby Street in the SoHo neighbourhood. The brick and mortar opening marks a strategic step in the label's ongoing domestic retail expansion.",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/retail/fashion-brand-von-dutch-expands-us-retail-presence-with-first-nyc-location/2026121676333",
-      "published": "2026-12-16T05:15:04+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "OVS posts nine-month revenue and profit gains driven by banner repositioning and Goldenpoint",
-      "summary_en": "Ovs store interior Credits: Ovs Italian apparel group OVS S.p.A. (OVS) recorded higher sales and operating profit in the first nine months of its 2026 financial year, outperforming a subdued domestic clothing market through banner repositioning and the consolidation of legwear retailer Goldenpoint. Consolidated net sales rose 7.5 percent year-over-year (YoY) to 1.34 billion euros (1.44 billion dollars) for the period ended October 31, 2026, while organic net sales excluding Goldenpoint grew 4.5 ",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/business/ovs-posts-nine-month-revenue-and-profit-gains-driven-by-banner-repositioning-and-goldenpoint/2026121676332",
-      "published": "2026-12-16T05:08:44+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Fashion leadership changes in 2026 and what they mean for 2027",
-      "summary_en": "Olivier Rousteing, Martine Rose and Pieter Mulier Credits: Rabanne, Kering and Versace In 2026, dozens of fashion companies changed leadership, from Balenciaga and Versace to Louis Vuitton and Moncler. Martine Rose became the first woman to lead Balenciaga's creative direction, Pieter Mulier left Alaïa for Versace, and executives moved between the luxury groups at speed, while several founders handed day-to-day management to a successor. The changes reached every segment of the market, from luxu",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/people/fashion-leadership-changes-in-2026-and-what-they-mean-for-2027/2026121676264",
-      "published": "2026-12-16T05:00:04+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Giorgio Armani: Agreement expected tomorrow for sale of 15 percent stake to L’Oréal and EssilorLuxottica and Armani heirs",
-      "summary_en": "Silvana Armani with models during the Giorgio Armani spring/summer 2027 runway show Credits: Courtesy of Giorgio Armani, credit Sgp Today, the board of directors of the Fondazione Giorgio Armani approved the sale of a 15 percent stake to French group L'Oréal, Franco-Italian eyewear company EssilorLuxottica and the Armani heirs. The foundation inherited the entirety of the group's share capital following the death of its founder, Giorgio Armani, in September 2025.",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/business/agreement-expected-tomorrow-for-sale-of-15-percent-stake-to-loreal-and-essilorluxottica/2026121576327",
-      "published": "2026-12-15T16:59:01+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Mayoral restructures leadership and names Rafael Domínguez de la Maza as new CEO",
-      "summary_en": "Exterior of the Mayoral two distribution centre of Mayoral Group in Malaga (Spain). Credits: Mayoral. Madrid – Mayoral Group, which owns a diversified portfolio of brands operating within the menswear, womenswear and, primarily, kidswear segments, has announced the appointment of Rafael Domínguez de la Maza as chief executive officer of the company. Effective January 1, he will succeed his brother, Manuel Domínguez de la Maza. Manuel will continue to guide the direction of the group in his role ",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/people/mayoral-restructures-leadership-and-names-rafael-dominguez-de-la-maza-as-new-ceo/2026121576331",
-      "published": "2026-12-15T15:13:51+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Fashion brands forecast to lose half of Google traffic by 2028",
-      "summary_en": "Image: FashionUnited AI The internet as we know it is changing, and the change is speeding up. Google handles more searches than ever, yet it sends fewer of those searchers on to other websites. Independent studies published in 2026 show that drop in clicks growing as the search engine answers more questions itself with artificial intelligence (AI).",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/business/fashion-brands-forecast-to-lose-half-of-google-traffic-by-2028/2026121576326",
-      "published": "2026-12-15T14:54:24+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Trade fair organiser RX acquires Performance Days",
-      "summary_en": "Performance Days in October 2026. Credits: Regina Henkel / FashionUnited UK trade fair organiser RX is acquiring the Munich-based functional textiles trade fair Performance Days. RX has completed the acquisition of Munich-based Design & Development GmbH Textile Consult. Alongside Performance Days, the company also owns the digital sourcing platform The Loop, RX announced on Monday. The company did not disclose a purchase price. Performance Days will become part of Functional Fabric Fair, RX's tr",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/fairs/trade-fair-organiser-rx-acquires-performance-days/2026121576330",
-      "published": "2026-12-15T14:41:02+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Oakley and Kiko Kostadinov release runway Terraforma sunglasses in limited edition",
-      "summary_en": "Credits: Oakley US eyewear brand Oakley, part of EssilorLuxottica, and London-based designer Kiko Kostadinov have released the Terraforma sunglasses as a limited edition. The frame was first shown on the Kiko Kostadinov spring/summer 2027 runway in Paris and is now available in two colourways. The release follows the Ellipse frame, another runway style from the partnership that Oakley and Kiko Kostadinov brought out in a limited edition in October. Design based on sculptural canvases The Terrafo",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/press/fashion/oakley-and-kiko-kostadinov-release-runway-terraforma-sunglasses-in-limited-edition/2026121576325",
-      "published": "2026-12-15T13:57:12+00:00",
       "category": "INDUSTRY",
       "featured": false
     }

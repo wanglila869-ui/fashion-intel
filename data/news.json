@@ -1,15 +1,45 @@
 {
-  "updated_at": "2026-12-20T02:40:21.287188+00:00",
+  "updated_at": "2026-12-21T02:56:25.216725+00:00",
   "total": 40,
   "items": [
+    {
+      "title": "Christopher King Creates a Showcase for Ultra Luxury",
+      "summary_en": "His passion for Italian artisanship, antiques and natural materials comes to life at his Manhattan town house, which launched this month.",
+      "summary_zh": "",
+      "source": "WWD",
+      "url": "https://wwd.com/business-news/retail/christopher-king-townhouse-ultra-luxury-1239502771/",
+      "published": "2026-12-20T17:07:31+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
     {
       "title": "Saidah Belo-Osagie May Be New to ‘Saturday Night Live,’ but She’s True to New York",
       "summary_en": "The new Season 52 cast member, who got her start skewering New York City gentrification on TikTok, has been an exciting addition to the late-night show’s lineup.",
       "summary_zh": "",
       "source": "Vogue",
       "url": "https://www.vogue.com/article/saidah-belo-osagie-snl-season-52-interview",
-      "published": "2026-12-20T00:57:29+00:00",
+      "published": "2026-12-20T13:27:07+00:00",
       "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "The Hot List: 20 Must-Have Pieces, According to Instagram’s Favorite Fashion Sourcer",
+      "summary_en": "Gab Waller’s monthly cheat sheet of things to shop now before the most dreaded three words in online shopping appear (“out of stock”).",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/the-hot-list-with-gab-waller",
+      "published": "2026-12-20T11:00:00+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "Inditex overtakes LVMH in value with half the sales",
+      "summary_en": "Image: Inditex. Spanish fast fashion group Inditex has overtaken French luxury group LVMH as the most valuable company in the FashionUnited Top 100 index, although LVMH sells twice as much. At the close on December 18, 2026, the owner of Zara, Massimo Dutti and Bershka was valued at 196.56 billion dollars, against 193.11 billion dollars for LVMH.",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/business/inditex-overtakes-lvmh-in-value-with-half-the-sales/2026122076398",
+      "published": "2026-12-20T07:39:08+00:00",
+      "category": "INDUSTRY",
       "featured": false
     },
     {
@@ -23,26 +53,6 @@
       "featured": false
     },
     {
-      "title": "Veronica Beard Alerts Customers to Data Security Incident Involving Yotpo Service Provider",
-      "summary_en": "The brand confirmed no payment information or passwords were compromised, but warned customers to be cautious of potential phishing attempts.",
-      "summary_zh": "",
-      "source": "WWD",
-      "url": "https://wwd.com/fashion-news/fashion-scoops/veronica-beard-alerts-customers-data-security-incident-yotpo-service-provider-1239506825/",
-      "published": "2026-12-19T19:35:59+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Nike’s Air Max 95 OG Big Bubble Is Getting New Heart-Covered Patent Leather Styles for Valentine’s Day",
-      "summary_en": "The 2027 releases have already started arriving at select international retailers.",
-      "summary_zh": "",
-      "source": "WWD",
-      "url": "https://wwd.com/footwear-news/sneaker-news/nikes-air-max-95-og-big-bubble-valentines-day-ir5114-001-1239506814/",
-      "published": "2026-12-19T19:00:23+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
       "title": "Blake Lively’s Winter Handbags Are Not for the Faint of Heart",
       "summary_en": "Come rain, shine, and a New York cold snap, Blake Lively is taking her covetable collection of suede Hermès bags out for a spin.",
       "summary_zh": "",
@@ -50,16 +60,6 @@
       "url": "https://www.vogue.com/article/blake-lively-winter-handbags-are-not-for-the-faint-of-heart-2026-12-19",
       "published": "2026-12-19T18:04:52+00:00",
       "category": "FASHION",
-      "featured": false
-    },
-    {
-      "title": "Debi Mazar Fronts Taller Marmo’s Holiday Campaign",
-      "summary_en": "Actress Debi Mazar appears in the festive, glamorous brand's pre-spring 2027 campaign.",
-      "summary_zh": "",
-      "source": "WWD",
-      "url": "https://wwd.com/fashion-news/fashion-scoops/debi-mazar-taller-marmos-holiday-pre-spring-campaign-1239505694/",
-      "published": "2026-12-19T17:00:00+00:00",
-      "category": "INDUSTRY",
       "featured": false
     },
     {
@@ -113,16 +113,6 @@
       "featured": false
     },
     {
-      "title": "Shop Our Favorite Celebrity Looks of the Week",
-      "summary_en": "Shop the best celebrity street style looks of the week, perfect for the season ahead—just a few simple clicks away.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/best-celebrity-outfits",
-      "published": "2026-12-18T17:43:04+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
       "title": "Six shifts changing returns management in 2027",
       "summary_en": "Between a fourth and a third of all online orders get returned, especially clothes. Credits: AI generated image by FashionUnited. For years, reverse logistics was treated as an operational afterthought—a necessary cost of doing business in an era of booming e-commerce. Retailers focused on driving down the expense of shipping a parcel back to a warehouse, inspecting it, and getting it off the loading dock.",
       "summary_zh": "",
@@ -143,16 +133,6 @@
       "featured": false
     },
     {
-      "title": "Kendall Jenner and Jacob Elordi Take Their Couple Style to the Slopes",
-      "summary_en": "Taking their shared penchant for gorpcore to new heights, Kendall Jenner and Jacob Elordi wore coordinating ski gear in Aspen.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/kendall-jenner-and-jacob-elordi-take-their-couple-style-to-the-slopes-2026-12-18",
-      "published": "2026-12-18T15:58:12+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
       "title": "Brand Radar: Bevza – the Ukrainian brand building womenswear on symbols",
       "summary_en": "Credits: Bevza Founded in Kyiv in 2006, Bevza has built its womenswear collections around minimalist design and Ukrainian cultural symbols. In 2026, the brand celebrates its 20th anniversary, with stockists in 16 countries and runway presentations in New York. From Kyiv to New York Svitlana Bevza founded the brand in Kyiv in 2006 and remains its creative director. Its headquarters and flagship store are also located in the Ukrainian capital. In February 2025, Bevza presented its fall/winter 2025",
       "summary_zh": "",
@@ -160,16 +140,6 @@
       "url": "https://fashionunited.com/news/fashion/brand-radar-bevza-the-ukrainian-brand-building-womenswear-on-symbols/2026121876396",
       "published": "2026-12-18T15:49:32+00:00",
       "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "In ‘Clarissa,’ the Fabrics Spin Tales of Their Own",
-      "summary_en": "Filmmakers Chuko Esiri and Arie Esiri sought out a crew of Nigerian collaborators for the film, including costume designer Eniola Dawodu, who borrowed from both archival and contemporary Nigerian fashion.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/clarissa-costumes-eniola-dawodu",
-      "published": "2026-12-18T15:47:23+00:00",
-      "category": "FASHION",
       "featured": false
     },
     {
@@ -399,6 +369,36 @@
       "source": "FashionUnited",
       "url": "https://fashionunited.com/news/business/mercules-targets-6-million-euros-in-sales-and-eyes-2027-with-a-focus-on-the-us-and-uk/2026121776365",
       "published": "2026-12-17T12:07:43+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "The Story Behind Dior Travel Retail Americas' VM Star Program",
+      "summary_en": "Credits: IWD Dior needs little introduction. Its travel retail network is another matter: a constellation of points of sale stretching from Canada to Argentina, across airports, cruise ships and border stores. Esteban Arias leads Visual Merchandising for Dior Travel Retail Americas. His passion for the work shows within minutes, and so does the goal that anchors it: every store, in every market, held to the same Dior standard. What makes his approach stand out is where he looked for the answer: ",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/business/the-story-behind-dior-travel-retail-americas-vm-star-program/2026121776362",
+      "published": "2026-12-17T09:08:11+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "Analysis: Leaner Capri pins Michael Kors revival on new CEO",
+      "summary_en": "Michael Kors boutique in Munich Image: Michael Kors Shares in US fashion group Capri Holdings fell 6.0% on December 14 and 7.3% on December 15 to close at 14.47 dollars, 30% below their November 16 close of 20.55 dollars. Capri owns Michael Kors and Jimmy Choo and trades on the New York Stock Exchange under the ticker CPRI. It is now worth about 1.5 billion dollars.",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/business/analysis-leaner-capri-pins-michael-kors-revival-on-new-ceo/2026121776360",
+      "published": "2026-12-17T08:13:21+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "ME+EM appoints Shazmeen Malik as chief product officer",
+      "summary_en": "ME+EM store LA Credits: ME+EM British luxury womenswear brand ME+EM Ltd has appointed Shazmeen Malik as its new chief product officer. Malik announced the move on LinkedIn, marking a transition from her recent advisory work and senior leadership tenure at online fashion retailer Asos.",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/people/me-em-appoints-shazmeen-malik-as-chief-product-officer/2026121776359",
+      "published": "2026-12-17T06:06:41+00:00",
       "category": "INDUSTRY",
       "featured": false
     }

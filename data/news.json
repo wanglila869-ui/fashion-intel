@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:56:35.973569+00:00",
+  "updated_at": "2026-12-25T03:42:29.355874+00:00",
   "total": 40,
   "items": [
     {
@@ -8,8 +8,248 @@
       "summary_zh": "",
       "source": "Vogue",
       "url": "https://www.vogue.com/fashion-shows/fall-2027-menswear/masu",
-      "published": "2026-12-24T03:54:25+00:00",
+      "published": "2026-12-25T03:41:09+00:00",
       "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "Massive Storm Doesn’t Dampen Positive Holiday Outlook",
+      "summary_en": "Storm Arabella cause floods, power outages and wrecked havoc on travel but is seen having little impact on holiday retail sales overall.",
+      "summary_zh": "",
+      "source": "WWD",
+      "url": "https://wwd.com/business-news/retail/massive-storm-positive-holiday-outlook-christmas-retail-1239511761/",
+      "published": "2026-12-24T21:37:00+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "The Designers of Tanner Fletcher Married in a “Christmas Kitsch” Wedding in Vermont",
+      "summary_en": "Between antique store cocktails, opera performances, and a private ‘White Christmas’ screening, Tanner Richie and Fletcher Kasell—the designers behind the brand Tanner Fletcher—gave their December wedding the full holiday-movie treatment.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/slideshow/tanner-richie-and-fletcher-kasell-wedding",
+      "published": "2026-12-24T19:01:58+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "The Story Behind Lily Collins’s Showstopping Final Look on ’Emily in Paris’",
+      "summary_en": "Supremely romantic, avant-garde, but also surprisingly toned-down for this particular expat: Costume designer Marylin Fitoussi breaks down Emily Cooper’s fashionable farewell.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/the-story-final-look-on-emily-in-paris",
+      "published": "2026-12-24T18:15:45+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "Brand Radar: Siedrés – the Turkish brand bringing print-led womenswear to stores",
+      "summary_en": "Siedrés Fall/Winter '26 campaign, Istanbul. Image: Siedrés Turkish womenswear label Siedrés offers retailers print-led dresses, skirts and separates made in Türkiye, and lists stockists on four continents. Its Resort '27 collection, with a campaign shot in Istanbul in November 2026, is now on its webshop. Siedrés Resort '27 campaign, Istanbul. Image: Siedrés A customer who comes for print Creative director Ceylin Türkkan Bilge co-founded the Istanbul label with Emir Bilge. The brand says it bega",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/fashion/brand-radar-siedres-the-turkish-brand-bringing-print-led-womenswear-to-stores/2026122476463",
+      "published": "2026-12-24T15:23:49+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "Brown, lace and polka dots: Which 2026 trends people actually wore",
+      "summary_en": "Image: Whering Trend forecasters called 2026 the year of glamour, sparkle and sportswear for every occasion. Wardrobe data from London-based app Whering suggests consumers went the other way, adding more classic and minimal clothing than a year earlier, and those were the pieces they wore. Several forecast trends were added in greater numbers without being worn much more, a gap buyers can plan around for 2027.",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/fashion/brown-lace-and-polka-dots-which-2026-trends-people-actually-wore/2026122476462",
+      "published": "2026-12-24T14:50:30+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "Shein shares down 27% since September IPO",
+      "summary_en": "Milan fashion show. Image: Shein Shein has been one of the weaker fashion investments of the autumn. Shares in the Singapore-headquartered, China-founded fast fashion retailer closed at 35.58 Hong Kong dollars on December 23, 26.7% below the 48.56 Hong Kong dollars investors paid in its initial public offering (IPO). Since the shares started trading on September 1, the average company in the FashionUnited Top 100 has lost about 8% of its value, and their combined market value has fallen about 12",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/business/shein-shares-down-27-since-september-ipo/2026122476459",
+      "published": "2026-12-24T14:12:29+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "AI in marketing and brand content: What you can do now",
+      "summary_en": "Image: FashionUnited AI British online retailer Asos told investors in November that AI Studios, its AI content workflow, now covers 25% of its product volumes, up from a proof of concept at the half year. German fashion platform About You said in July that around 90% of its e-commerce production used AI-assisted workflows, and German fashion groups s.Oliver and Betty Barclay were already using its tool, Scayle Studios. Irish retailer Primark now writes product descriptions with Claude, from US ",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/business/ai-in-marketing-and-brand-content-what-you-can-do-now/2026122476461",
+      "published": "2026-12-24T14:07:34+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "HBO’s New ‘Harry Potter’ Series Is Giving Us an Excuse to Revisit Our Potterhead Era (Stylishly, of Course)",
+      "summary_en": "Ahead of the Christmas Day premiere, we’re embracing our childhood nostalgia with fashion collaborations that speak to our adult tastes.",
+      "summary_zh": "",
+      "source": "WWD",
+      "url": "https://wwd.com/shop/shop-fashion/harry-potter-tv-show-fashion-accessories-merchandise-online-1239511815/",
+      "published": "2026-12-24T14:00:00+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "Analysis: Groupe Dynamite wins back investors with raised outlook",
+      "summary_en": "Rendering of the Garage UK flagship store opening in 2026 Image: Garage Shares in Canadian fashion retailer Groupe Dynamite rose 38.8% in the four weeks to December 23, from a closing price of 51.82 Canadian dollars on November 25 to 71.94 Canadian dollars. The rally accelerated after third-quarter results on December 8, a higher revenue outlook and a special dividend, and made it one of the biggest monthly gainers in FashionUnited's Top 100 index.",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/business/analysis-groupe-dynamite-wins-back-investors-with-raised-outlook/2026122476458",
+      "published": "2026-12-24T13:38:44+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "Ten Books That Inspired the 2026 Runways to Read This Holiday Break",
+      "summary_en": "Take it fresh from the runways: sometimes a designer's moodboard is the perfect place to find your next holiday read.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/ten-books-that-inspired-the-2026-runways-to-read-this-holiday-break",
+      "published": "2026-12-24T13:00:00+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "Snap Into the Holidays With These Luxury Crackers",
+      "summary_en": "Dress up dinner party tables with these luxury crackers from department stores like Fortnum & Mason, Harrods, Selfridges and Claridge's.",
+      "summary_zh": "",
+      "source": "WWD",
+      "url": "https://wwd.com/fashion-news/fashion-scoops/holiday-crackers-fortnum-mason-harrods-selfridges-claridges-1239507812/",
+      "published": "2026-12-24T12:56:25+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "Christian Dior restructuring: Arnault Family announces 426-euro per share cash offer",
+      "summary_en": "Christian Dior Credits: Christian Dior The Arnault family group has set a cash tender offer price of 426 euros (455.59 dollars) per share for French luxury house Christian Dior, as part of a broader effort to simplify its corporate structures.",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/business/christian-dior-restructuring-arnault-family-announces-426-euro-per-share-cash-offer/2026122476457",
+      "published": "2026-12-24T12:51:42+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "On the Podcast: Club Kid, Jane Austen Adaptations, Dudamania, and More Cultural Highlights of 2026",
+      "summary_en": "With just a few days left in the year, Chloe gathered two of Vogue’s most cultured writers and editors, Marley Marius and Emma Specter, to look back on the best films, shows, albums, and other happenings of 2026.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/on-the-podcast-the-best-in-2026-culture-club-kid-jane-austen-adaptations-dudamania-and-more",
+      "published": "2026-12-24T11:30:00+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "The 5 Biggest Red Carpet Trends Of 2026",
+      "summary_en": "Naked dressing is still the norm and Carolyn Bessette-Kennedy was the muse of the year. These are the biggest red-carpet fashion trends of 2026.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/the-5-biggest-red-carpet-trends-of-2026",
+      "published": "2026-12-24T11:00:00+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "Shop Our Favorite Celebrity Looks of the Week",
+      "summary_en": "Shop the best celebrity street style looks of the week, perfect for the season ahead—just a few simple clicks away.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/best-celebrity-outfits",
+      "published": "2026-12-24T11:00:00+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "Mariah Carey’s Christmas Style Includes Gucci Stiletto Boots and Heels With More Than 10,000 Crystals",
+      "summary_en": "The \"Queen of Christmas\" brings her high-glamour approach to holiday dress on and offstage in Gucci, Giuseppe Zanotti and more.",
+      "summary_zh": "",
+      "source": "WWD",
+      "url": "https://wwd.com/footwear-news/shoe-trends/mariah-carey-christmas-holiday-shoe-style-1239509829/",
+      "published": "2026-12-24T10:00:00+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "‘Emily in Paris’’s Costume Designer on the Show’s Grand Finale",
+      "summary_en": "“Emily in Paris” costume designer Marylin Fitoussi talks us through the fashion of the final season, from Emily’s unexpected final look to her all-time favorite “Emily in Paris” outfit.",
+      "summary_zh": "",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/emily-in-paris-season-six-costumes",
+      "published": "2026-12-24T06:46:21+00:00",
+      "category": "FASHION",
+      "featured": false
+    },
+    {
+      "title": "Known for Collectible Design and Interiors, Achille Salvagni Makes His Hospitality Debut",
+      "summary_en": "The Rome-based designer and architect, who is known for making couture furniture and lighting with the same artisans that maintain the masterpieces of Vatican City, talks to WWD about Le Graal Cortina and more.",
+      "summary_zh": "",
+      "source": "WWD",
+      "url": "https://wwd.com/home-design/interior-design/achille-salvagni-makes-hospitality-debut-le-graal-1239507811/",
+      "published": "2026-12-24T06:01:00+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "Inside brand book clubs: fashion in search of connection",
+      "summary_en": "A book club organised by the fashion brand Petite Mendigote. Credits: Petite Mendigote. At the second edition of the Petite Mendigote book club, two attendees approached Sybille Roger-Vasselin, the founder of the brand. “They told me: we came back together, we met at your first book club and have been close friends ever since,” she recalls. This anecdote captures the essence of these evenings: the connection is not forged between the brand and its customer, as in traditional client relations, bu",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/culture/inside-brand-book-clubs-fashion-in-search-of-connection/2026122476452",
+      "published": "2026-12-24T06:00:56+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "Fashion on screen: The most influential films and series of 2026",
+      "summary_en": "Image for illustrative purposes. Credits: Unsplash / Pauline Iakovleva Whether seeking an in-depth look into a notable figure or total immersion in the industry, the films and series of 2026 offer plenty for fashion enthusiasts. FashionUnited highlights some of the most fashionable releases from the past year. Documentary: Avedon Leading and legendary fashion photographer Richard Avedon is the subject of this documentary. Through archival footage and interviews with his inner circle, the film ou",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/culture/fashion-on-screen-the-most-influential-films-and-series-of-2026/2026122476300",
+      "published": "2026-12-24T06:00:21+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "Bluestar Alliance signs license agreement for Hurley menswear categories in the US and Canada",
+      "summary_en": "Hurley Credits: Hurley US brand management firm Bluestar Alliance has signed a license agreement with Canadian apparel manufacturer Lamour Hosiery and US outdoor apparel provider Terramar Sports for the lifestyle brand Hurley. Under the terms of the agreement, the two companies will design, produce and distribute Hurley-branded men's socks, underwear and sleepwear across the US and Canada.",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/business/bluestar-alliance-signs-license-agreement-for-hurley-menswear-categories-in-the-us-and-canada/2026122476456",
+      "published": "2026-12-24T05:58:12+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "How US consumers shopped in 2026: Shein report highlights demand for versatile fashion and value",
+      "summary_en": "Shein headquarters, Singapore. Credits: Shein. Singapore-based global fashion and lifestyle retailer Shein has released its ‘2026 US Trends Report’, offering an analysis of consumer purchasing behaviour across all 50 US states. Following its inaugural edition last year, the report combines product performance rankings from January 1, 2026, to November 16, 2026, with select categories tracked through October 14, 2026, alongside a national customer survey that garnered 19,110 responses for most qu",
+      "summary_zh": "",
+      "source": "FashionUnited",
+      "url": "https://fashionunited.com/news/retail/how-us-consumers-shopped-in-2026-shein-report-highlights-demand-for-versatile-fashion-and-value/2026122476455",
+      "published": "2026-12-24T05:29:20+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "Celebrity Makeup Artist Hung Vanngo’s Best Red Carpet Beauty Looks Throughout the Years",
+      "summary_en": "Named the Red Carpet Makeup Artist of the Year at WWD’s upcoming Style Awards, Vanngo has prepped A-listers from Anne Hathaway to Selena Gomez and beyond.",
+      "summary_zh": "",
+      "source": "WWD",
+      "url": "https://wwd.com/pop-culture/celebrity-news/best-red-carpet-beauty-hung-vanngo-makeup-artist-1239511156/",
+      "published": "2026-12-24T05:01:00+00:00",
+      "category": "INDUSTRY",
+      "featured": false
+    },
+    {
+      "title": "EXCLUSIVE: Saltyface Enters Ulta Beauty Nationwide",
+      "summary_en": "Vancouver-based self-tanning brand Saltyface is set to launch its bestselling Face Set at all Ulta Beauty locations and online Saturday, with the broader collection debuting Feb. 21.",
+      "summary_zh": "",
+      "source": "WWD",
+      "url": "https://wwd.com/beauty-industry-news/skin-care/saltyface-enters-ulta-beauty-nationwide-1239502880/",
+      "published": "2026-12-24T05:01:00+00:00",
+      "category": "INDUSTRY",
       "featured": false
     },
     {
@@ -40,36 +280,6 @@
       "url": "https://www.vogue.com/article/a-year-in-vintage-2026",
       "published": "2026-12-23T22:13:59+00:00",
       "category": "FASHION",
-      "featured": false
-    },
-    {
-      "title": "Nike’s Cult-favorite Air Bakin Sneaker Is Getting a New Colorway That Could Have Been an Original Style",
-      "summary_en": "The sneaker's retro campaign will continue well into 2027.",
-      "summary_zh": "",
-      "source": "WWD",
-      "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-bakin-sp-electro-purple-total-orange-black-release-date-jj6660-500-1239511644/",
-      "published": "2026-12-23T20:32:45+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Every Air Jordan Sneaker Releasing in January",
-      "summary_en": "Including Free the Youth's Air Jordan 3 collab and an original Air Jordan 12 colorway.",
-      "summary_zh": "",
-      "source": "WWD",
-      "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-release-date-calendar-january-2027-1239511257/",
-      "published": "2026-12-23T19:54:07+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Material World: Spinnova Delays US IPO, Unifi Refinances Debt",
-      "summary_en": "The Finnish fiber developer pushes its planned Nasdaq listing into 2027, while Next Level Apparel joins Sedex.",
-      "summary_zh": "",
-      "source": "WWD",
-      "url": "https://wwd.com/sourcing-journal/sustainability/spinnova-ipo-unifi-next-level-sedex-1239509666/",
-      "published": "2026-12-23T19:00:00+00:00",
-      "category": "INDUSTRY",
       "featured": false
     },
     {
@@ -133,66 +343,6 @@
       "featured": false
     },
     {
-      "title": "When He’s Not on a Runway, You Can Find Male Model Simon Nessman On His Boat",
-      "summary_en": "A catch-up with longtime male model Simon Nessman: on his first big break, personal style, and why he loves to sail.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/simon-nessman-model-interview-2026-12-18",
-      "published": "2026-12-23T13:00:00+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
-      "title": "Ten Books That Inspired the 2026 Runways to Read This Holiday Break",
-      "summary_en": "Take it fresh from the runways: sometimes a designer's moodboard is the perfect place to find your next holiday read.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/ten-books-that-inspired-the-2026-runways-to-read-this-holiday-break",
-      "published": "2026-12-23T13:00:00+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
-      "title": "French Bangs: The Effortlessly Chic Hair Trend to Try for 2027",
-      "summary_en": "The face-framing hair trend to try for 2027 are French bangs—flattering, versatile, and low-maintenance, with just the right touch of nonchalance.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/french-bangs",
-      "published": "2026-12-23T13:00:00+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
-      "title": "Let the 2027 Pre-Fall Collections Inspire Your Next Holiday ’Fit",
-      "summary_en": "Take a look at the 2027 pre-fall collections for some holiday dressing inspiration.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/let-the-2027-pre-fall-collections-inspire-your-next-holiday-fit",
-      "published": "2026-12-23T12:00:00+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
-      "title": "Vogue Editor’s Pick Their Favorite Street Style Photo of 2026",
-      "summary_en": "Our favorite street style photos from 2026 include Emma Corrin and Alessandra Michele.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/vogue-editors-pick-their-favorite-street-style-photo-of-2026",
-      "published": "2026-12-23T11:00:00+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
-      "title": "10 Iconic ’90s Airport Outfits to Re-create",
-      "summary_en": "Style tips to steal from the decade’s chicest travelers.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/90s-airport-outfits",
-      "published": "2026-12-23T11:00:00+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
       "title": "Karen Millen returns to bridal with new collection ‘The Art of Forever’",
       "summary_en": "Karen Millen returns to bridal with new collection ‘The Art of Forever’. Credits: Karen Millen. Karen Millen is re-entering the bridal market with the launch of a new collection, ‘The Art of Forever’, extending the British fashion brand’s occasionwear offering into wedding dressing. Positioned around craftsmanship, tailoring and contemporary femininity, the collection is designed to cater to a range of celebrations, from intimate city ceremonies and destination weddings to events beyond the wedd",
       "summary_zh": "",
@@ -200,16 +350,6 @@
       "url": "https://fashionunited.com/news/fashion/karen-millen-returns-to-bridal-with-new-collection-the-art-of-forever/2026122376449",
       "published": "2026-12-23T10:39:09+00:00",
       "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Nobody Wore Denim Quite Like Clint Eastwood",
-      "summary_en": "From the spaghetti Westerns that made him a star to his final appearance onscreen, Clint Eastwood had a lifelong affinity for America's most democratic fabric.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/the-enduring-cool-of-clint-eastwoods-denim-2026-12-23",
-      "published": "2026-12-23T09:05:18+00:00",
-      "category": "FASHION",
       "featured": false
     },
     {
@@ -243,16 +383,6 @@
       "featured": false
     },
     {
-      "title": "The Most-Read Vogue Business Stories of 2026",
-      "summary_en": "Ferritin face, fashion schools, trend predictions, and the rise of Gen Alpha: here’s what Vogue Business readers clicked on this year.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/the-most-read-vogue-business-stories-of-2026",
-      "published": "2026-12-23T05:30:00+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
       "title": "Frasers Group increases stake in Burberry to 8.1 percent",
       "summary_en": "Burberry store interior Credits: Burberry UK-based retail conglomerate Frasers Group has increased its voting-rights exposure in British luxury fashion house Burberry Group to 8.10 percent, according to a regulatory filing published on December 21, 2026.",
       "summary_zh": "",
@@ -263,142 +393,12 @@
       "featured": false
     },
     {
-      "title": "The Best Films of 2026, According to Vogue",
-      "summary_en": "Should you find yourself idly scrolling through the streamers or googling showtimes over the holiday break, consider this list a guide to some of the can’t-miss performances of the year.",
-      "summary_zh": "",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/best-films-of-2026",
-      "published": "2026-12-22T23:51:54+00:00",
-      "category": "FASHION",
-      "featured": false
-    },
-    {
       "title": "Fossil tops 10 biggest valuation risers in fashion Top 100",
       "summary_en": "'Nick Jonas x Fossil' collection Image: Fossil by Anthony Mandler The fashion companies whose stock market value grew most in 2026 are small, out of favour at the start of the year and mostly American. Of the companies in the FashionUnited Top 100 index, US watch group Fossil, US bag brand Vera Bradley and US healthcare apparel company Figs grew their market capitalisation the most between December 31, 2025 and December 21, 2026. Each gained more than 90%.",
       "summary_zh": "",
       "source": "FashionUnited",
       "url": "https://fashionunited.com/news/business/fossil-tops-10-biggest-valuation-risers-in-fashion-top-100/2026122276444",
       "published": "2026-12-22T17:32:50+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "AI in planning, buying and pricing: What you can do now",
-      "summary_en": "Image: FashionUnited AI Fashion executives rank inventory first among ways to protect margins in 2027, according to McKinsey, and 41% say seasonal products sold below expectations this year. Software companies are moving to match: on November 23, Finnish planning company Relex Solutions bought London-based Autone to offer fashion brands one system from the buying plan to the final markdown.",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/business/ai-in-planning-buying-and-pricing-what-you-can-do-now/2026122276443",
-      "published": "2026-12-22T17:28:10+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Knottery & Co.'s Yong Wang on the tie revival, deadstock silk and growing through Nordstrom",
-      "summary_en": "Knottery & Co.'s Yong Wang / Knottery & Co. campaign imagery. Credits: Knottery & Co. Interview A few years ago, ties were mostly for weddings, boardrooms and job interviews. Today, a younger generation is wearing them in brighter colors, playful patterns and less conventional ways.",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/business/knottery-co-s-yong-wang-on-the-tie-revival-deadstock-silk-and-selling-on-nordstrom/2026122276402",
-      "published": "2026-12-22T17:00:00+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Genesco appoints former Crocs digital chief Adam Michaels to its board",
-      "summary_en": "Genesco appoints former Crocs digital chief Adam Michaels to its board Credits: Genesco Genesco has appointed Adam B. Michaels, former executive vice president and chief digital officer of Crocs, to its board of directors as an independent director. The appointment takes effect on January 31, the first day of Genesco's new fiscal year. The Nashville-based company also said that Thurgood Marshall, Jr. will retire from the board at the end of its 2027 annual meeting in June. Marshall has been a di",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/people/genesco-appoints-former-crocs-digital-chief-adam-michaels-to-its-board/2026122276442",
-      "published": "2026-12-22T13:56:23+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Citizens of Humanity Group appoints Tony Lee and Tim Yang to lead menswear",
-      "summary_en": "Citizens of Humanity Credits: Citizens of Humanity Los Angeles-based denim company Citizens of Humanity Group has appointed Tony Lee as creative director of Citizens of Humanity Men's and Tim Yang as design director of Agolde Men's, as it expands its menswear business. The group announced the appointments on LinkedIn, describing them as the next chapter for its growing menswear business. Lee and Yang will build on the denim foundations of their respective brands while expanding each label's read",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/people/citizens-of-humanity-group-appoints-tony-lee-and-tim-yang-to-lead-menswear/2026122276441",
-      "published": "2026-12-22T12:38:01+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Ernesto Naranjo wins the 2026 Vogue Fashion Fund, becoming the seventh IED Madrid alumnus to receive this award",
-      "summary_en": "Courtesy of Ernesto Naranjo. Credits: IED IED Madrid is strengthening its international reputation with this latest recognition in its 15th edition, honouring key talents from the industry who have studied at our institution. Moisés Nieto, Carlota Barrera, Pepa Salazar, María Ke Fisherman, Jaime Álvarez (Mans), Tíscar Espadas and, now, Ernesto Naranjo: seven IED Madrid winners across the award's 15 editions. Ernesto Naranjo , a former fashion student at IED Madrid, has been named the winner of t",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/education/schools/ernesto-naranjo-wins-the-2026-vogue-fashion-fund-becoming-the-seventh-ied-madrid-alumnus-to-receive-this-award/2026122276439",
-      "published": "2026-12-22T09:58:50+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "European Footwear Confederation names Marek Górecki as next president",
-      "summary_en": "European Footwear Confederation names Marek Górecki as next president Credits: European Footwear Confederation The European Footwear Confederation (CEC) has nominated Marek Górecki, president of the Polish Footwear and Leather Association (PIPS), as its next president. Górecki will take up the role in January 2027 for a three-year mandate. The nomination was made at the confederation's General Assembly in December. Górecki succeeds Rosana Perán, under whose presidency CEC opened its membership t",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/people/european-footwear-confederation-names-marek-gorecki-as-next-president/2026122276438",
-      "published": "2026-12-22T09:15:50+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Barbed wire lingerie and a RIMOWA bag: work by third-year students at Artemis Academie",
-      "summary_en": "Credits: Artemis Academie This is not a graduation project. Lingerie with barbed wire. A bag concept for RIMOWA that's about the journey, not the destination. Work by third-year students at Artemis Academie shows what happens when fashion starts with an idea rather than a product. It sounds like the work of an established agency: a complete lingerie line with a campaign, packaging and a catwalk through the streets of Amsterdam. Or a new luxury product with film, retail design and a brand activat",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/education/schools/barbed-wire-lingerie-and-a-rimowa-bag-work-by-third-year-students-at-artemis-academie/2026122276437",
-      "published": "2026-12-22T08:57:54+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "H&M Group exits Syre and scraps 600 million dollar recycled polyester deal",
-      "summary_en": "Recyceltes Polyester Credits: Syre H&M Group is selling its stake in Syre Impact AB, the textile-to-textile recycling company it helped set up. It is also ending its commercial partnership with Syre, which includes an agreement to buy 600 million dollars' worth of polyester made from textile waste.",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/business/h-m-group-exits-syre-and-scraps-600-million-dollar-recycled-polyester-deal/2026122276436",
-      "published": "2026-12-22T08:44:18+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Nike terminates Kevin Durant's lifetime contract",
-      "summary_en": "Kevin Durant Credits: Nike US sportswear manufacturer Nike has unexpectedly parted ways with basketball star Kevin Durant. A company spokesperson stated on Monday in a release obtained by several US media outlets that the 38-year-old is no longer a Nike athlete, effective immediately. The contract was originally signed as a lifetime deal. The company did not provide any reasons for the decision. It thanked Durant and wished him all the best. The Houston Rockets player had been a brand ambassador",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/business/nike-terminates-kevin-durants-lifetime-contract/2026122276435",
-      "published": "2026-12-22T08:21:30+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "How artificial intelligence reshaped fashion education in 2026",
-      "summary_en": "Credits: FashionUnited ai ROUND-UP Artificial intelligence moved from experimental pilots to core curriculum architecture across fashion education in 2026, prompting institutions to rethink technical training, classroom collaboration, and long-term career preparation. The following roundup examines the key developments reported on FashionUnited this year. Istituto Marangoni Miami integrates artificial intelligence into fashion education to teach critical editing Istituto Marangoni Miami integrat",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/education/news/how-artificial-intelligence-reshaped-fashion-education-in-2026/2026122276414",
-      "published": "2026-12-22T08:00:00+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "How fashion retailers can prepare for Ramadan and Eid al-Fitr",
-      "summary_en": "Les Atelier campaign Credits: photographer Zineb Koutten In the Middle East, Ramadan has long been a key moment on the commercial calendar. In countries where Islam plays a central role in society, retailers align their collections, in-store displays and marketing activities with the fasting month and the concluding celebration of Eid al-Fitr. This period also offers compelling commercial opportunities for retailers in Western markets, including Europe and the US. The significance of Ramadan as ",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/fashion/how-fashion-retailers-can-prepare-for-ramadan-and-eid-al-fitr/2026122276422",
-      "published": "2026-12-22T06:00:20+00:00",
-      "category": "INDUSTRY",
-      "featured": false
-    },
-    {
-      "title": "Wolverine Worldwide appoints Felicia Williams to board of directors",
-      "summary_en": "Wolverine Worldwide appoints Felicia Williams to board of directors Credits: Wolverine Worldwide via Business Wire US-based footwear and apparel group Wolverine World Wide, Inc., has appointed Felicia Williams to its board of directors. The appointment took effect on December 17, 2026. Wolverine Worldwide chairman of the board, Tom Long, commented on the appointment: “We are excited to welcome Felicia to the Board. She brings an exceptional combination of financial expertise, deep consumer and r",
-      "summary_zh": "",
-      "source": "FashionUnited",
-      "url": "https://fashionunited.com/news/people/wolverine-worldwide-appoints-felicia-williams-to-board-of-directors/2026122276433",
-      "published": "2026-12-22T05:47:43+00:00",
       "category": "INDUSTRY",
       "featured": false
     }
